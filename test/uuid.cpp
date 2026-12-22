@@ -116,3 +116,10 @@ TEST(UuidTest, output)
   ASSERT_EQ((std::string)uuid, "550e8400-e29b-41d4-a716-446655440000");
 }
 };
+
+#include "../src/dll_probe.h"
+
+TEST(DllProbeTest, StaticDataMembersImportProperly) {
+    EXPECT_EQ(zim::PublicProbe::value, 42);
+    EXPECT_EQ(zim::PrivateProbe::value, 99);
+}
