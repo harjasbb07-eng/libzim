@@ -48,7 +48,8 @@ common_sources = [
     'log.cpp',
     'suggestion.cpp',
     'suggestion_iterator.cpp',
-    'version.cpp'
+    'version.cpp',
+    'dll_probe.cpp'
 ]
 
 if host_machine.system() == 'windows'
